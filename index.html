@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Проблема SEO: отсутствует meta description -->
+    <title>Производственная линия | Панель оператора</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <main class="container">
+        <h1 class="container__title">Производственная линия: панель оператора</h1>
+
+        <section class="panel" aria-labelledby="quality-title">
+            <h2 class="panel__title" id="quality-title">Контроль качества партии</h2>
+
+            <label class="form__label" for="total-parts">Всего деталей:</label>
+            <input class="form__input" type="number" id="total-parts" value="1000" min="1">
+
+            <label class="form__label" for="defect-parts">Брак:</label>
+            <input class="form__input" type="number" id="defect-parts" value="25" min="0">
+
+            <button class="btn" id="btn-calc" type="button">Рассчитать процент брака</button>
+
+            <p class="result" id="quality-result" role="status" aria-live="polite">
+                Процент брака: —
+            </p>
+        </section>
+
+        <section class="panel" aria-labelledby="bars-title">
+            <h2 class="panel__title" id="bars-title">Загрузка участков</h2>
+
+            <div class="bars" id="bars"></div>
+
+            <button class="btn" id="btn-render" type="button">Обновить диаграмму</button>
+
+            <!-- Проблема доступности: кнопка-иконка без aria-label -->
+            <button class="icon-btn" id="btn-reset" type="button">⟲</button>
+
+            <p class="status" id="status" role="status" aria-live="polite">
+                Готово к работе.
+            </p>
+        </section>
+
+        <!-- Проблема доступности: изображение без alt -->
+        <img src="img/conveyor.png" class="conveyor-img" width="260" height="140">
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
