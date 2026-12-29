@@ -36,7 +36,7 @@
             <button class="btn" id="btn-render" type="button">Обновить диаграмму</button>
 
             <!-- Проблема доступности: кнопка-иконка без aria-label -->
-            <button class="icon-btn" id="btn-reset" type="button">⟲</button>
+            <button class="icon-btn" id="btn-reset" type="button" aria-label="Сбросить диаграмму">⟲</button>
 
             <p class="status" id="status" role="status" aria-live="polite">
                 Готово к работе.
@@ -44,7 +44,8 @@
         </section>
 
         <!-- Проблема доступности: изображение без alt -->
-        <img src="img/conveyor.png" class="conveyor-img" width="260" height="140">
+        <img src="img/conveyor.png" class="conveyor-img" width="260" height="140"
+     alt="Конвейерная лента производственной линии">
     </main>
 
     <script src="js/main.js"></script>
