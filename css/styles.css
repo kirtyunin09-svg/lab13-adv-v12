@@ -107,7 +107,7 @@ body {
 .status {
     margin-top: 12px;
     font-size: 14px;
-    color: #cfd6df;
+    color: #3a4654; /* контраст выше 4.5:1 */
 }
 
 .conveyor-img {
